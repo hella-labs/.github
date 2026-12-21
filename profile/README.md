@@ -21,7 +21,7 @@ We build and maintain open-source developer tools designed for realistic, zero-b
 
 ### 🔗 Connect & Learn More
 * 🌐 **Website & Services:** [hellalabs.dev](https://hellalabs.dev)
-* 📝 **Technical Blog:** [Topic Zero Blog](https://hellalabs.dev) & [DEV Community](https://dev.to)
-* 💼 **LinkedIn:** [Hella Labs](https://linkedin.com)
-* 🐦 **X (Twitter):** [@Hella_Web3](https://x.com)
-* 📬 **Get in Touch:** [Book a 30-minute call](https://hellalabs.dev) or email us at `anataliocs@gmail.com`
+* 📝 **Technical Blog:** [Topic Zero Blog](https://hellalabs.dev/blog/) & [DEV Community](https://dev.to/hella-labs)
+* 💼 **LinkedIn:** [Hella Labs](https://www.linkedin.com/company/hella-labs)
+* 🐦 **X (Twitter):** [@Hella_Web3](https://x.com/Hella_Web3)
+* 📬 **Get in Touch:** [Book a 30-minute call](https://hellalabs.dev/contact/) or email us at `chris@hellalabs.dev`
